@@ -184,6 +184,48 @@ export const defaultProjects = [
     featured: true,
     order: 3,
   },
+  {
+    _id: 'project-004',
+    title: 'محطة كونكورد للوقود - فرع 2 (Concord Fuel Station)',
+    description: 'Official website and digital platform for Concord Fuel Station (Branch 2) in Saudi Arabia, specializing in diesel supply and fuel delivery across Jeddah, Makkah, and industrial zones. Features bilingual Arabic/English support, dark and light mode, an interactive fleet showcase, a smart diesel quantity and ETA calculator, an interactive coverage selector, and instant WhatsApp ordering.',
+    tags: ['React.js', 'Tailwind CSS', 'Bilingual (AR/EN)', 'Dark Mode', 'WhatsApp Integration'],
+    image: {
+      url: '/projects/concord-fuel.png',
+      public_id: 'proj_concord_fuel',
+    },
+    githubUrl: '',
+    liveUrl: 'https://concordfuel.com/',
+    featured: true,
+    order: 4,
+  },
+  {
+    _id: 'project-005',
+    title: 'متجر أفورا الإلكتروني | الرياض (AFORA Commerce)',
+    description: 'Full-featured e-commerce storefront in Riyadh, Saudi Arabia, supporting Arabic and English, multi-currency switching (SAR/USD), and dark/light mode. Includes multi-department product carousels, variant selection, wishlist and shopping cart management, seasonal collections, instant WhatsApp support, and an integrated smart AI shopping assistant.',
+    tags: ['Next.js', 'React.js', 'E-Commerce', 'Bilingual (AR/EN)', 'AI Assistant'],
+    image: {
+      url: '/projects/afora-store.png',
+      public_id: 'proj_afora_store',
+    },
+    githubUrl: '',
+    liveUrl: 'https://afora-storefront.vercel.app',
+    featured: true,
+    order: 5,
+  },
+  {
+    _id: 'project-006',
+    title: 'عيادة نوديسك كلينك | نظام حجوزات ومتجر طبي (NODISC Clinic)',
+    description: 'Comprehensive medical clinic platform for NODISC Clinic (Neurosurgery & Spine Surgery), featuring an online appointment booking system, an integrated medical supplies store, specialized departments and services, free medical campaigns tracking, a patient recovery and educational library, bilingual support, dark/light mode, and a smart medical AI assistant.',
+    tags: ['React.js', 'Booking System', 'Medical E-Commerce', 'Bilingual (AR/EN)', 'AI Assistant'],
+    image: {
+      url: '/projects/nodisc-clinic.png',
+      public_id: 'proj_nodisc_clinic',
+    },
+    githubUrl: '',
+    liveUrl: 'https://nodisc-clinic.vercel.app',
+    featured: true,
+    order: 6,
+  },
 ];
 
 export const defaultCertificates = [
